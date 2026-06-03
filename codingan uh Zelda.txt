@@ -1,0 +1,77 @@
+codingan uh Zelda
+
+level 1 button :
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class Level1Button : MonoBehaviour
+{
+    public void OnLevel1ButtonPressed()
+    {
+        Debug.Log("Tombol Level 1 ditekan!"); // Buat test
+
+        // Cek apakah scene Level1 ada
+        if (Application.CanStreamedLevelBeLoaded("Level1"))
+        {
+            Debug.Log("Loading Level1...");
+            SceneManager.LoadScene("Level1");
+        }
+        else
+        {
+            Debug.LogError("Scene 'Level1' TIDAK DITEMUKAN! Buka Build Settings -> Add Open Scene");
+        }
+    }
+}
+
+
+button cancel :
+using UnityEngine;
+using UnityEngine.SceneManagement;
+
+public class CancelButton : MonoBehaviour
+{
+    public void OnCancelButtonPressed()
+    {
+        Debug.Log("Tombol Cancel ditekan!"); // Buat test
+
+        // Cek apakah scene MainMenu ada
+        if (Application.CanStreamedLevelBeLoaded("MainMenu"))
+        {
+            Debug.Log("Loading MainMenu...");
+            SceneManager.LoadScene("MainMenu");
+        }
+        else
+        {
+            Debug.LogError("Scene 'MainMenu' TIDAK DITEMUKAN! Buka Build Settings -> Add Open Scene");
+        }
+    }
+}
+
+
+
+
+
+
+https://chat.deepseek.com/a/chat/s/b58ff537-297a-4556-b1ee-a6bb1489f617
+
+
+
+
+
+Among Us!
+
+Selamat datang di Among Us!
+Kamu berperan sebagai Crewmate yang
+harus menyelesaikan misi di luar angkasa.
+ Cara Bermain:
+- Gerakkan karakter untuk mengumpulkan koin
+- Kumpulkan koin sebanyak mungkin untuk
+  menambah score kamu
+- Hindari musuh yang menghalangi jalanmu
+- Jika HP habis, permainan berakhir
+ Tips:
+- Ambil semua koin di setiap level
+- Perhatikan HP kamu selalu
+- Selesaikan semua level untuk menang
+
+Selamat bermain dan semoga berhasil!
